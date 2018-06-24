@@ -10,10 +10,10 @@ These are build notes for [donkeycar](http://www.donkeycar.com/) platform using 
 |[Step-down USB DC-DC converter with LCD](https://www.oomipood.ee/ee/product/ps_step_down_ind_toitemoodul_dc_dc_step_down_1_3_37v_15w_lm2596s_led_n) | 12 €  |
 |Total                         | 266 € |
 
-Some EU RC Car shops:
-    * [Photopoint](https://www.photopoint.ee/kaugjuhitavad-autod?&m=5875&fg=3090&os=1&new=0&pp=36&view=grid&s=price_asc)
-    * [VRX Racing Italy](https://www.vrxracing.it/prodotto/coyote-ebd-suv-110-off-road-elettrico-a-spazzola-2-4-ghz-4wd-rtr-vrx/)
-    * [Gear7](http://gear7.eu/)
+### Some EU RC Car shops
+* [Photopoint](https://www.photopoint.ee/kaugjuhitavad-autod?&m=5875&fg=3090&os=1&new=0&pp=36&view=grid&s=price_asc)
+* [VRX Racing Italy](https://www.vrxracing.it/prodotto/coyote-ebd-suv-110-off-road-elettrico-a-spazzola-2-4-ghz-4wd-rtr-vrx/)
+* [Gear7](http://gear7.eu/)
 
 ## RPi3+
 
