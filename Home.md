@@ -17,7 +17,7 @@ These are build notes for [donkeycar](http://www.donkeycar.com/) platform using 
 
 ## RPi3+
 
-* [Electronics diagram](donkeycar-electronics-diagram.pdf)
+* [Electronics diagram](../Electronics.pdf)
 
 ### Wiring
 * 3V3 - red
