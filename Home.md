@@ -1,4 +1,4 @@
-These are build notes for [donkeycar](http://www.donkeycar.com/) platform using [VRX Racing Coyote EBD 1:10](http://www.riverhobby.com/en/detail.php?id=48) as base. See also http://diyrobocars.com/ and http://docs.donkeycar.com/
+These are (work in progress) build notes for [donkeycar](http://www.donkeycar.com/) platform using [VRX Racing Coyote EBD 1:10](http://www.riverhobby.com/en/detail.php?id=48) as base. See also http://diyrobocars.com/ and http://docs.donkeycar.com/
 
 ## BOM
 | component                    | cost  |
