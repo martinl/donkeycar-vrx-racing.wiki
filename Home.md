@@ -5,7 +5,7 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 | ---------------------------- | ----: |
 |[VRX Racing Coyote EBD (RTR)](http://www.riverhobby.com/en/detail.php?id=48)                        | 162 € |
 |[Raspberry Pi 3+](https://www.oomipood.ee/product/2842228_raspberry_pi_3_mudel_b_moodul_1_4ghz_1gb) | 42 €  |
-|[Raspberry Pi Camera](https://www.oomipood.ee/product/2510728_raspberry_pi_camera_board_8mp_v2)     | 39 €  |
+|[Raspberry Pi Wide Angle Camera](https://amazon.com/gp/product/B00N1YJKFS)     | 39 €  |
 |[SD Card 16GB](https://www.oomipood.ee/kataloog/tme/toode?sku=SDSDUNB-016G-GN3IN)     | 10 €  |
 |[Servo Driver PCA9586](https://www.oomipood.ee/product/pca9685_shield_mugandusplaat_mootorite_uhendamiseks_raspberryle?q=pca9685) | 11 €  |
 |[Step-down USB DC-DC converter with LCD](https://www.oomipood.ee/ee/product/ps_step_down_ind_toitemoodul_dc_dc_step_down_1_3_37v_15w_lm2596s_led_n) | 12 €  |
