@@ -13,6 +13,7 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 
 ### Some EU RC Car shops
 * [Photopoint](https://www.photopoint.ee/kaugjuhitavad-autod?&m=5875&fg=3090&os=1&new=0&pp=36&view=grid&s=price_asc)
+* [EuroRC](https://www.eurorc.com/)
 * [VRX Racing Italy](https://www.vrxracing.it/prodotto/coyote-ebd-suv-110-off-road-elettrico-a-spazzola-2-4-ghz-4wd-rtr-vrx/)
 * [Gear7](http://gear7.eu/)
 
