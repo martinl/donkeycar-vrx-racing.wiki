@@ -9,7 +9,7 @@ These are build notes for [donkeycar](http://www.donkeycar.com/) platform using 
 |[SD Card 16GB](https://www.oomipood.ee/kataloog/tme/toode?sku=SDSDUNB-016G-GN3IN)     | 10 €  |
 |[Servo Driver PCA9586](https://www.oomipood.ee/product/pca9685_shield_mugandusplaat_mootorite_uhendamiseks_raspberryle?q=pca9685) | 11 €  |
 |[Step-down USB DC-DC converter with LCD](https://www.oomipood.ee/ee/product/ps_step_down_ind_toitemoodul_dc_dc_step_down_1_3_37v_15w_lm2596s_led_n) | 12 €  |
-|Total                         | 276 € |
+|**Total**                        | **276 €** |
 
 ### Some EU RC Car shops
 * [Photopoint](https://www.photopoint.ee/kaugjuhitavad-autod?&m=5875&fg=3090&os=1&new=0&pp=36&view=grid&s=price_asc)
