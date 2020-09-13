@@ -1,5 +1,15 @@
 These are (work in progress) build notes for [donkeycar](http://www.donkeycar.com/) platform using [VRX Racing Coyote EBD 1:10](http://www.riverhobby.com/en/detail.php?id=48) as base. See also http://diyrobocars.com/ and http://docs.donkeycar.com/
 
+## TODO
+- [x] order components
+- [x] make base for components (plywood)
+- [x] assemble components
+- [x] install donkeycar on laptop
+- [x] install raspbian on rpi3
+- [x] update raspbian
+- [x] configure raspbian
+- [ ] install donkeycar on rpi3
+
 ## BOM
 | component                    | cost  |
 | ---------------------------- | ----: |
