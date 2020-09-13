@@ -5,7 +5,7 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 - [x] make base for components (plywood)
 - [x] assemble components
 - [x] install donkeycar on laptop
-- [x] install raspbian on rpi3
+- [x] install raspbian on rpi3 (http://docs.donkeycar.com/guide/robot_sbc/setup_raspberry_pi/)
 - [x] update raspbian
 - [x] configure raspbian
 - [ ] install donkeycar on rpi3
