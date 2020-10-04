@@ -13,6 +13,11 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 - [x] install donkeycar
 - [x] create donkeycar setup 
 
+### Use
+- [ ] calibration
+- [ ] ML model training
+- [ ] race!
+
 ## BOM
 | component                    | cost  |
 | ---------------------------- | ----: |
