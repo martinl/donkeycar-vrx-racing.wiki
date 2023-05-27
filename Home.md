@@ -14,7 +14,7 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 - [x] create donkeycar setup 
 
 ### Use
-- [ ] calibration
+- [x] calibration
 - [ ] ML model training
 - [ ] race!
 
