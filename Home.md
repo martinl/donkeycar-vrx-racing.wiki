@@ -18,7 +18,7 @@ These are (work in progress) build notes for [donkeycar](http://www.donkeycar.co
 - [ ] ML model training
 - [ ] race!
 
-## BOM
+## BOM (2020)
 | component                    | cost  |
 | ---------------------------- | ----: |
 |[VRX Racing Coyote EBD (RTR)](http://www.riverhobby.com/en/detail.php?id=48)                        | 162 € |
